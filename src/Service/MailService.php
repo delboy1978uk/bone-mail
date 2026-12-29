@@ -2,18 +2,12 @@
 
 namespace Bone\Mail\Service;
 
-use Bone\View\ViewEngine;
-use Bone\Server\SiteConfig;
 use Bone\Server\SiteConfigAwareInterface;
 use Bone\Server\Traits\HasSiteConfigTrait;
 use Bone\View\Traits\HasViewTrait;
 use Bone\View\ViewAwareInterface;
 use Bone\Mail\EmailMessage;
-
-use Laminas\Mime\Message;
-use Laminas\Mime\Part;
 use Symfony\Component\Mailer\Mailer;
-use Symfony\Component\Mailer\Transport\TransportInterface;
 
 class MailService implements SiteConfigAwareInterface, ViewAwareInterface
 {

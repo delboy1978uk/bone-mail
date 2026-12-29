@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Bone\Mail;
 
 use Symfony\Component\Mime\Address;
